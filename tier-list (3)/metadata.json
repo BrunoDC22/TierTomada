@@ -1,0 +1,5 @@
+{
+  "name": "Tier list",
+  "description": "A desktop-optimized tier list application where you can upload 22 movies and rank them into 7 custom categories from Cult to Trash using smooth drag-and-drop interactions.",
+  "requestFramePermissions": []
+}

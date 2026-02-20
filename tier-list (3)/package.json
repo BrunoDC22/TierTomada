@@ -1,0 +1,27 @@
+
+{
+  "name": "tomada3-tierlist",
+  "version": "1.0.0",
+  "description": "Tier List Cinematográfica Tomada 3",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable"
+  },
+  "author": "Tomada 3",
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.tomada3.tierlist",
+    "productName": "Tomada3TierList",
+    "win": {
+      "target": "portable",
+      "icon": "icon.png"
+    },
+    "directories": {
+      "output": "dist"
+    }
+  }
+}
